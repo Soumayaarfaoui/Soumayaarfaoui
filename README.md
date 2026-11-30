@@ -33,7 +33,7 @@
 ## ☁️ Azure Learning Challenge *(In Progress)*
 
 - **100 Days of Azure – KodeKloud**
-  - [100-days-of-azure](https://github.com/Soumayaarfaoui/100-days-of-azure-kodekloud)
+  - [100-days-of-azure](https://github.com/Soumayaarfaoui/100-days-of-cloud-Azure.git)
 
 ## 🏆 Certifications
 
